@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Company Registration / Service Request Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Company Registration & Service Request</h1>
+        
+        <form>
+          
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" 
+                       required 
+                       minlength="3" 
+                       maxlength="50" 
+                       pattern="[A-Za-z ]+" 
+                      
+                    placeholder="Enter your full name">
+                <br>
+                
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" 
+                       required 
+                       placeholder="your@email.com"><br>
+                
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" 
+                       required 
+                       pattern="[0-9]{10}" 
+                       title="Please enter a 10-digit phone number"
+                       placeholder="0712345678">
+                <div class="hint">10 digits, numbers only</div>
+            </fieldset><BR><Br>
+            
+           
+            <fieldset>
+                <legend> Company Information</legend>
+                
+                <label for="company-name">Company Name:</label>
+                <input type="text" id="company-name" name="company-name" 
+                       required 
+                       minlength="2"
+                       placeholder="Your company name">
+                
+                <label for="website">Company Website:</label>
+                <input type="url" id="website" name="website" 
+                       required 
+                       placeholder="https://www.yourcompanyname.com">
+                
+                <label for="company-size">Company Size:</label>
+                <select id="company-size" name="company-size" required>
+                    <option value="">-- Select company size --</option>
+                    <option value="1-10">1-10 employees</option>
+                    <option value="11-50">11-50 employees</option>
+                    <option value="51-200">51-200 employees</option>
+                    <option value="201-500">201-500 employees</option>
+                    <option value="500+">500+ employees</option>
+                </select>
+                
+                <label for="industry">Industry:</label>
+                <input type="text" id="industry" name="industry" 
+                       required 
+                       placeholder="e.g., Technology, Healthcare, Finance">
+            </fieldset><br><br>
+            
+           
+            <fieldset>
+                <legend> Service Request</legend>
+                
+                <label>Service Type:</label>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="service-type" value="consulting" required>
+                        Consulting
+                    </label>
+                    <label>
+                        <input type="radio" name="service-type" value="support">
+                        Technical Support
+                    </label>
+                    <label>
+                        <input type="radio" name="service-type" value="development">
+                        Development
+                    </label>
+                    <label>
+                        <input type="radio" name="service-type" value="training">
+                        Training
+                    </label><br>
+                </div>
+                
+                <label>Preferred Contact Method:</label>
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" name="contact-method" value="email">
+                        Email
+                    </label>
+                    <label>
+                        <input type="checkbox" name="contact-method" value="phone">
+                        Phone
+                    </label>
+                    <label>
+                        <input type="checkbox" name="contact-method" value="sms">
+                        SMS
+                    </label>
+                </div><br>
+                
+                <div class="row">
+                    <div>
+                        <label for="appointment-date">Appointment Date:</label>
+                        <input type="date" id="appointment-date" name="appointment-date" 
+                               required 
+                               min="2026-03-10" 
+                               max="2026-12-31">
+                    </div><br>
+                    
+                    <div>
+                        <label for="appointment-time">Appointment Time:</label>
+                        <input type="time" id="appointment-time" name="appointment-time" required>
+                    </div><br>
+                </div>
+                
+                <label for="budget">Budget Range (KSH):</label>
+                <select id="budget" name="budget" required>
+                    <option value="">-- Select budget range --</option>
+                    <option value="<1000">Less than 1,000</option>
+                    <option value="1000-5000">1,000 - 5,000</option>
+                    <option value="5001-10000">5,001 - 10,000</option>
+                    <option value="10001-50000">10,001 - 50,000</option>
+                    <option value="50000+">50,000+</option>
+                </select>
+            </fieldset>
+            
+           
+            <fieldset>
+                <legend> Message and Agreement</legend>
+                
+                <label for="additional-info">Additional Information:</label>
+                <textarea id="additional-info" name="additional-info" 
+                          rows="15" 
+                          maxlength="800"
+                          placeholder="Tell us more about your needs..."></textarea>
+                <div class="hint">Maximum 500 characters</div>
+                
+                <div class="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the Terms and Conditions and confirm that the information provided is accurate</label>
+                </div>
+            </fieldset><br><br>
+            
+           
+            <div class="button-group">
+                <button type="submit"> Submit Request</button>
+                <button type="reset"> Reset Form</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
